@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi there! I'm Jorge Parra.
+### I´m from Bucaramanga, Colombia.
 
-<!--
-**jparra820-dev/jparra820-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Biologist / Software development student** passionate about science, taxonomy, botany, data science and software development.
 
-Here are some ideas to get you started:
+### About Me
+- Holds a Bachelor's Degree in **Biology** from Universidad Industrial de Santander (UIS) and currently pursuing an associate degree in **Software Development** in Universidad Autónoma de Bucaramanga.
+- I'm currently studying and strengthening my skills in **R / RStudio**, **Relational Databases (SQLite)**, and **Object-Oriented Programming (OOP) (Python and JAVA)**.
+- My goal is to build a solid portfolio by working on practical projects, data analysis scripts, and software applications.
+- Always eager to learn new tools and software architecture principles to boost my career.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech & Tools
+- **Languages & Tools:** R, RStudio, Java, SQLite, Git, GitHub, Python.
